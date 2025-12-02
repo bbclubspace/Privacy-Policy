@@ -1,6 +1,6 @@
 # Privacy Policy
 
-_Last updated: 24 April 2025_
+_Last updated: 24 September 2025_
 
 BBCLUB built the **LingoWorld** app as a **Free** app. This SERVICE is provided by BBCLUB at no cost and is intended for use as is.
 
